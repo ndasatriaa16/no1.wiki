@@ -1,0 +1,30 @@
+-Latar Belakang
+   Adanya aplikasi ini karena permasalahan penumpang yang harus menunggu angkot cukup lama dikarenakan pengeteman dan permasalahan sopir yang tertembak 
+  karena jarak yang terlalu dekat dengan sopir lain.
+ Tujuan :
+ * Penumpang
+  1. Memudahkan Penumpang untuk tidak berlama lama menunggu angkot datang
+  2. Penumpang bisa mengetahui angkot mana yang akan segera berangkat jika sedang berada di terminal
+  3. Memudahkan penumpang untuk memborong angkot jika ingin berpergian ke suatu tempat
+ * Supir
+  1. Memudahkan supir untuk mengetahui posisi supir di depan dan belakangnya ketika sedang berada di rute supaya bisa meregangkan jarak agar tidak berebut 
+     penumpang atau tertembak
+  2. Mempermudah sopir untuk jasa borong memborong angkot
+- Branding
+ * Merk : Eliction
+ * Tagline : Angkot Online pertama diIndonesia
+ * Campaign : Bagaimana membuat aplikasi yang membuat orang merasakan kemudahan dan tidak ribet saat mau naik angkot
+ * Target User : Semua kalangan yang sedang berada di Cikajang
+ * User Experience Theme : 
+  1. Mudah
+  2. Sederhana 
+  3. Ala ala langit cerah
+  4. Design Inspiration : 
+![320065-P989IT-133](https://github.com/ndasatriaa16/no1/assets/144712874/f469be8b-217c-46d1-95d8-5e6fca7eef04)
+
+- Descrption 
+ * icon home untuk tampilan awal
+ * icon borong untuk fitur borong
+ * icon account untuk informasi akun    
+
+  
